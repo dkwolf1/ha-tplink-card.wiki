@@ -4,6 +4,8 @@
 
 See your TP-Link Deco mesh in Home Assistant. The dashboard shows how Deco units are linked, which devices are connected, and how much traffic Deco reports. Select a Deco unit to see its connected clients and available diagnostics.
 
+From version 1.7.0, the card and editor follow your Home Assistant profile language. They use Dutch for Dutch profiles and English for other languages.
+
 ![Wide view with four example Deco units, network traffic and diagnostics](https://raw.githubusercontent.com/dkwolf1/ha-tplink-card/main/docs/screenshots/desktop.png)
 
 [Mobile screenshot](https://github.com/dkwolf1/ha-tplink-card/blob/main/docs/screenshots/mobile.png)
