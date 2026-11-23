@@ -1,0 +1,26 @@
+# ha-tplink-card
+
+[English](Home)
+
+Bekijk je TP-Link Deco-mesh in Home Assistant. De kaart laat zien hoe je Deco-units zijn gekoppeld, welke apparaten verbonden zijn en hoeveel verkeer Deco rapporteert. Selecteer een Deco-unit om de verbonden apparaten en beschikbare diagnosegegevens te bekijken.
+
+![Brede weergave met vier voorbeeldunits, netwerkverkeer en diagnostiek](https://raw.githubusercontent.com/dkwolf1/ha-tplink-card/main/docs/screenshots/desktop.png)
+
+[Mobiele weergave](https://github.com/dkwolf1/ha-tplink-card/blob/main/docs/screenshots/mobile.png)
+
+## Aan de slag
+
+1. Stel de [TP-Link Deco-integratie](https://github.com/dkwolf1/ha-deco) in en controleer of Home Assistant je Deco-units toont.
+2. [Installeer de kaart](Installatie) via Marketplace, HACS of handmatig.
+3. [Maak de kaart breder](Installatie#kaart-breder-maken) op een bestaand tabblad met secties of geef haar een eigen paneeltabblad.
+
+## Wat je op de kaart ziet
+
+- **Mesh en clients** toont de door Deco gemelde koppelingen en de verbonden apparaten per unit.
+- **Netwerkactiviteit** toont de actuele download- en uploadsnelheid. De grafiek gebruikt metingen die Home Assistant Recorder opslaat.
+- **WiFi en diagnose** toont de netwerkstatus en beschikbare metingen voor CPU, geheugen, backhaul en API. Wat je ziet hangt af van je Deco-model en welke entiteiten aanstaan.
+- **Clientbeheer** laat Home Assistant-beheerders optioneel apparaten blokkeren, deblokkeren of hernoemen. [Clientbeheer instellen](Clientbeheer)
+
+Ontbreekt de kaart, zie je de verkeerde mesh of blijft de grafiek leeg? Bekijk [veelvoorkomende problemen](Installatie#veelvoorkomende-problemen).
+
+[Broncode](https://github.com/dkwolf1/ha-tplink-card) · [Laatste release](https://github.com/dkwolf1/ha-tplink-card/releases/latest) · [Probleem melden](https://github.com/dkwolf1/ha-tplink-card/issues/new/choose)

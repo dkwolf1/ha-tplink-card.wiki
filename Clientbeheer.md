@@ -1,0 +1,29 @@
+# Clientbeheer
+
+[Startpagina](Startpagina) · [English](Client-controls)
+
+De kaart is standaard alleen-lezen. Een Home Assistant-beheerder kan blokkeren en hernoemen afzonderlijk aanzetten.
+
+## Een apparaat blokkeren of deblokkeren
+
+Je hebt **ha-tplink-card v1.5.0 of nieuwer** en [ha-deco v4.0.0 of nieuwer](https://github.com/dkwolf1/ha-deco/releases/tag/v4.0.0) nodig.
+
+1. Zet **Clientbeheer toestaan** aan in de kaarteditor of gebruik `client_controls: true` in YAML. Laat **Clients** zichtbaar.
+2. Beheer je meerdere meshes, kies dan de juiste onder **Mesh-installatie** of stel de exacte `entry_id` in via YAML.
+3. Kies onder **Clientbeheer** voor **Blokkeren** of **Deblokkeren**. Bevestig een blokkade. De kaart toont de door Deco gemelde uitkomst of een foutmelding.
+
+De kaart gebruikt het geverifieerde MAC-adres en de mesh-installatie voor `tplink_deco.set_client_blocked`. Ook bekende offline apparaten komen in aanmerking. De getoonde blokkeeruitkomst hoort bij de laatste actie die Deco vanuit deze kaart heeft bevestigd.
+
+## Een verbonden apparaat hernoemen
+
+Je hebt **ha-tplink-card v1.6.0 of nieuwer** en [ha-deco v4.1.0 of nieuwer](https://github.com/dkwolf1/ha-deco/releases/tag/v4.1.0) met de actie `tplink_deco.rename_client` nodig.
+
+1. Zet **Deco-clients hernoemen toestaan** aan in de kaarteditor of gebruik `client_rename: true` in YAML. Laat **Clients** zichtbaar.
+2. Kies bij meerdere meshes de juiste **Mesh-installatie** of stel de bijbehorende `entry_id` in via YAML.
+3. Kies onder **Clientbeheer** voor **Hernoemen** bij een verbonden apparaat. Voer een naam in van maximaal 32 UTF-8-bytes en kies **Hernoemen bevestigen**.
+
+De kaart verifieert de mesh en het MAC-adres van het apparaat. De naam wijzigt op de Deco en de entiteits-ID blijft gelijk. De kaart toont eventuele fouten en geeft de nieuwe naam weer zodra Home Assistant die doorgeeft.
+
+![Hernoemvenster met een voorbeeldnaam en een knop om te bevestigen](https://raw.githubusercontent.com/dkwolf1/ha-tplink-card/v1.6.0/docs/screenshots/client-rename.png)
+
+Ontbreken de knoppen, controleer dan je beheerdersaccount, de gekozen mesh en of Home Assistant de bijbehorende actie aanbiedt. Controleer bij hernoemen ook of het apparaat verbonden is.
