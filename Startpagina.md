@@ -4,7 +4,7 @@
 
 Bekijk je TP-Link Deco-mesh in Home Assistant. De kaart laat zien hoe je Deco-units zijn gekoppeld, welke apparaten verbonden zijn en hoeveel verkeer Deco rapporteert. Selecteer een Deco-unit om de verbonden apparaten en beschikbare diagnosegegevens te bekijken.
 
-Vanaf versie 1.7.0 volgen de kaart en editor de taal van je Home Assistant-profiel. Bij een Nederlands profiel zie je Nederlands, bij andere talen Engels.
+De kaart en editor volgen de taal van je Home Assistant-profiel. Engels en Nederlands zijn beschikbaar vanaf versie 1.7.0. Versie 1.8.0 voegt Duits en Frans toe. Voor overige talen gebruikt de kaart Engels.
 
 ![Brede weergave met vier voorbeeldunits, netwerkverkeer en diagnostiek](https://raw.githubusercontent.com/dkwolf1/ha-tplink-card/main/docs/screenshots/desktop.png)
 
