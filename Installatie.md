@@ -14,6 +14,14 @@ Gebruik voor alleen-lezenweergave [amosyuen/ha-tplink-deco](https://github.com/a
 
 Gebruik op oudere installaties met HACS de [HACS-link](https://my.home-assistant.io/redirect/hacs_repository/?owner=dkwolf1&repository=ha-tplink-card&category=plugin). Voor een lokale test volg je de stappen voor [handmatig installeren](https://github.com/dkwolf1/ha-tplink-card#handmatig). Gebruik één dashboardbron voor de kaart.
 
+## Wifi scannen en optimaliseren
+
+**Breaking change voor wifi-testbuilds in v2.0.0.** De popup blijft verborgen zolang de geïnstalleerde integratieversie niet aan de onderstaande minimumversie voldoet.
+
+Huidige kanalen en breedtes verschijnen als de geselecteerde hoofd-Deco ze rapporteert. De knop **Wifi scannen en optimaliseren** vereist [dkwolf1/ha-deco v4.2.0-beta.1 of nieuwer](https://github.com/dkwolf1/ha-deco/releases/tag/v4.2.0-beta.1) en compatibele wifi-entiteiten voor je geselecteerde mesh. De kaart controleert de geïnstalleerde integratieversie via Home Assistant. Schakel de experimentele functie in en stel de SSH-vingerafdruk in bij de integratie om de beschikbare acties als beheerder te gebruiken. [Handleiding voor de wifi-monitor](https://github.com/dkwolf1/ha-tplink-card#wifi-kanalen-en-experimentele-optimalisatie)
+
+[Deutsch](https://github.com/dkwolf1/ha-tplink-card#wlan-auf-deutsch) · [Français](https://github.com/dkwolf1/ha-tplink-card#wi-fi-en-français)
+
 ## Kaart breder maken
 
 Laat **Formaat** op **Automatisch** staan. Vanaf 800 px kaartbreedte gebruikt de kaart twee kolommen. Wil je een eigen tabblad voor de kaart, kies dan **Paneel (1 kaart)** en plaats de kaart daar alleen.

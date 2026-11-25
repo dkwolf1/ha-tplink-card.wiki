@@ -14,6 +14,14 @@ For read-only monitoring, use [amosyuen/ha-tplink-deco](https://github.com/amosy
 
 For older installations with HACS, use the [HACS repository link](https://my.home-assistant.io/redirect/hacs_repository/?owner=dkwolf1&repository=ha-tplink-card&category=plugin). For a local test, follow the [manual installation steps](https://github.com/dkwolf1/ha-tplink-card#manual-installation). Use a single dashboard resource for the card.
 
+## Wi-Fi scan and optimization
+
+**Breaking change for Wi-Fi preview builds in v2.0.0.** The popup stays hidden until the installed integration meets the minimum version below.
+
+Current channels and widths appear when the selected main Deco reports them. The **Wi-Fi scan and optimization** button requires [dkwolf1/ha-deco v4.2.0-beta.1 or later](https://github.com/dkwolf1/ha-deco/releases/tag/v4.2.0-beta.1) and compatible Wi-Fi entities for your selected mesh. The card checks the installed integration version through Home Assistant. To use the available actions as an administrator, enable the experimental feature and configure the SSH host fingerprint in the integration. [Wi-Fi monitor documentation](https://github.com/dkwolf1/ha-tplink-card#wi-fi-channels-and-experimental-optimization)
+
+[Deutsch](https://github.com/dkwolf1/ha-tplink-card#wlan-auf-deutsch) · [Français](https://github.com/dkwolf1/ha-tplink-card#wi-fi-en-français)
+
 ## Make the card wider
 
 Leave the card's layout setting on **Automatic**. The card uses two columns when it has at least 800 px of space. For a dedicated tab, choose **Panel (1 card)** and place the card there on its own.
