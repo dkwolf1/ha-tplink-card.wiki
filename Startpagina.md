@@ -12,7 +12,7 @@ De kaart en editor volgen de taal van je Home Assistant-profiel. Engels en Neder
 
 ## Aan de slag
 
-1. Stel de [TP-Link Deco-integratie](https://github.com/dkwolf1/ha-deco) in en controleer of Home Assistant je Deco-units toont.
+1. Stel een [compatibele TP-Link Deco-integratie](Installatie#compatibele-integraties) in en controleer of Home Assistant je Deco-units toont.
 2. [Installeer de kaart](Installatie) via Marketplace, HACS of handmatig.
 3. [Maak de kaart breder](Installatie#kaart-breder-maken) op een bestaand tabblad met secties of geef haar een eigen paneeltabblad.
 

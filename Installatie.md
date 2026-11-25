@@ -2,9 +2,13 @@
 
 [Startpagina](Startpagina) · [English](Installation)
 
-Stel eerst de [TP-Link Deco-integratie](https://github.com/dkwolf1/ha-deco) in en controleer of je Deco-units zichtbaar zijn in Home Assistant.
+## Compatibele integraties
 
-1. Open in Home Assistant 2026.11 of nieuwer **Instellingen → Marketplace → Toevoegen via link**. Plak `https://github.com/dkwolf1/ha-tplink-card` en kies zo nodig **Dashboard**.
+Gebruik voor alleen-lezenweergave [amosyuen/ha-tplink-deco](https://github.com/amosyuen/ha-tplink-deco), [dkwolf1/ha-deco](https://github.com/dkwolf1/ha-deco) of een andere integratie die compatibele `tplink_deco`-entiteiten aanbiedt. Controleer of je Deco-units zichtbaar zijn in Home Assistant. Voor optioneel [clientbeheer](Clientbeheer) heb je `dkwolf1/ha-deco` v4.0.0 of nieuwer nodig voor blokkeren en deblokkeren, en v4.1.0 of nieuwer voor hernoemen.
+
+## De kaart installeren
+
+1. Open in Home Assistant 2026.11 of nieuwer **Instellingen → Marketplace** en zoek in de standaardcatalogus op **ha-tplink-card**.
 2. Open **ha-tplink-card**, installeer de kaart en vernieuw je browser. Beheer je bronnen via YAML, neem dan het pad van de JavaScript-module over uit Marketplace.
 3. Bewerk je dashboard en kies **ha-tplink-card** onder **Kaart toevoegen**. Gebruik voor een YAML-kaart `type: custom:tplink-deco-mesh-card`.
 

@@ -12,7 +12,7 @@ The card and editor follow your Home Assistant profile language. English and Dut
 
 ## Get started
 
-1. Set up the [TP-Link Deco integration](https://github.com/dkwolf1/ha-deco) and check that Home Assistant lists your Deco units.
+1. Set up a [compatible TP-Link Deco integration](Installation#integration-compatibility) and check that Home Assistant lists your Deco units.
 2. [Install the card](Installation) through Marketplace, HACS or manually.
 3. [Make the card wider](Installation#make-the-card-wider) in a Sections view, or give it a dedicated Panel tab.
 
