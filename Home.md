@@ -20,7 +20,8 @@ The card and editor follow your Home Assistant profile language. English and Dut
 
 - **Mesh and clients** shows the connections reported by Deco and the devices connected to each unit.
 - **Network activity** shows current download and upload rates. The chart uses measurements stored by Home Assistant Recorder.
-- **Wi-Fi and diagnostics** shows Wi-Fi status and available CPU, memory, backhaul and API measurements. Availability depends on your Deco model and enabled entities.
+- **Wi-Fi networks** shows network status and reported channels. The monitor and guest and IoT switches require compatible entities and a supported integration version. [Wi-Fi controls](Installation#wi-fi-scan-and-optimization)
+- **Technical diagnostics** expands the per-Deco table and API details. Select a Deco to see its details higher on the card.
 - **Client controls** let Home Assistant administrators optionally block, unblock or rename devices. [Set up client controls](Client-controls)
 
 If the card is missing, shows the wrong mesh, or has an empty chart, see [common problems](Installation#common-problems).

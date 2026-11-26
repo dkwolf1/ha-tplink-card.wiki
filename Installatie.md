@@ -16,9 +16,9 @@ Gebruik op oudere installaties met HACS de [HACS-link](https://my.home-assistant
 
 ## Wifi scannen en optimaliseren
 
-**Breaking change voor wifi-testbuilds in v2.0.0.** De popup blijft verborgen zolang de geïnstalleerde integratieversie niet aan de onderstaande minimumversie voldoet.
+**Gewijzigde versievereiste.** De knop **Wifi scannen en optimaliseren** en de schakelaars voor **Gastnetwerk** en **IoT-netwerk** vereisen **dkwolf1/ha-deco v4.2.0-beta.2 of nieuwer**. Oudere versies kunnen gemelde kanalen, kanaalbreedtes en netwerkstatus blijven tonen. [Releases van ha-deco](https://github.com/dkwolf1/ha-deco/releases)
 
-Huidige kanalen en breedtes verschijnen als de geselecteerde hoofd-Deco ze rapporteert. De knop **Wifi scannen en optimaliseren** vereist [dkwolf1/ha-deco v4.2.0-beta.1 of nieuwer](https://github.com/dkwolf1/ha-deco/releases/tag/v4.2.0-beta.1) en compatibele wifi-entiteiten voor je geselecteerde mesh. De kaart controleert de geïnstalleerde integratieversie via Home Assistant. Schakel de experimentele functie in en stel de SSH-vingerafdruk in bij de integratie om de beschikbare acties als beheerder te gebruiken. [Handleiding voor de wifi-monitor](https://github.com/dkwolf1/ha-tplink-card#wifi-kanalen-en-experimentele-optimalisatie)
+Kies bij meerdere meshes de juiste hoofd-Deco onder **Mesh-installatie**. Home Assistant-beheerders kunnen de schakelaars onder **WiFi-netwerken** gebruiken als de gekozen mesh de bijbehorende entiteiten aanbiedt. Schakel voor scannen en optimaliseren ook de experimentele functie in en stel de SSH-vingerafdruk in bij de integratie. [Wifi instellen en bedienen](https://github.com/dkwolf1/ha-tplink-card#wifi-kanalen-en-experimentele-optimalisatie)
 
 [Deutsch](https://github.com/dkwolf1/ha-tplink-card#wlan-auf-deutsch) · [Français](https://github.com/dkwolf1/ha-tplink-card#wi-fi-en-français)
 
@@ -42,4 +42,5 @@ Open op een bestaand tabblad met **Secties** de **YAML van het tabblad**. Zet `m
 
 - **Kaart ontbreekt na installatie.** Vernieuw je browser en controleer het pad van de dashboardbron en het type **JavaScript-module**.
 - **Verkeerde mesh.** Kies in de kaarteditor de juiste **Mesh-installatie**.
+- **Wifi-bediening ontbreekt.** Controleer de geïnstalleerde ha-deco-versie, de gekozen mesh en de bijbehorende entiteiten. Gebruik voor de acties een Home Assistant-beheerdersaccount.
 - **Live doorvoer en een lege grafiek.** Controleer of Home Assistant Recorder de totale download- en uploadsensoren opneemt.

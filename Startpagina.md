@@ -20,7 +20,8 @@ De kaart en editor volgen de taal van je Home Assistant-profiel. Engels en Neder
 
 - **Mesh en clients** toont de door Deco gemelde koppelingen en de verbonden apparaten per unit.
 - **Netwerkactiviteit** toont de actuele download- en uploadsnelheid. De grafiek gebruikt metingen die Home Assistant Recorder opslaat.
-- **WiFi en diagnose** toont de netwerkstatus en beschikbare metingen voor CPU, geheugen, backhaul en API. Wat je ziet hangt af van je Deco-model en welke entiteiten aanstaan.
+- **WiFi-netwerken** toont de netwerkstatus en gemelde kanalen. De monitor en de gast- en IoT-schakelaars vereisen compatibele entiteiten en een ondersteunde integratieversie. [Wifi-bediening](Installatie#wifi-scannen-en-optimaliseren)
+- Open **Technische diagnose** voor de tabel per Deco en de API-details. Selecteer een Deco om zijn details hoger op de kaart te zien.
 - **Clientbeheer** laat Home Assistant-beheerders optioneel apparaten blokkeren, deblokkeren of hernoemen. [Clientbeheer instellen](Clientbeheer)
 
 Ontbreekt de kaart, zie je de verkeerde mesh of blijft de grafiek leeg? Bekijk [veelvoorkomende problemen](Installatie#veelvoorkomende-problemen).

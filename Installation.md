@@ -16,9 +16,9 @@ For older installations with HACS, use the [HACS repository link](https://my.hom
 
 ## Wi-Fi scan and optimization
 
-**Breaking change for Wi-Fi preview builds in v2.0.0.** The popup stays hidden until the installed integration meets the minimum version below.
+**Compatibility change.** The **Wi-Fi scan and optimization** button and the **Guest network** and **IoT network** switches require **dkwolf1/ha-deco v4.2.0-beta.2 or later**. Earlier versions can still show reported channels, widths and network status. [ha-deco releases](https://github.com/dkwolf1/ha-deco/releases)
 
-Current channels and widths appear when the selected main Deco reports them. The **Wi-Fi scan and optimization** button requires [dkwolf1/ha-deco v4.2.0-beta.1 or later](https://github.com/dkwolf1/ha-deco/releases/tag/v4.2.0-beta.1) and compatible Wi-Fi entities for your selected mesh. The card checks the installed integration version through Home Assistant. To use the available actions as an administrator, enable the experimental feature and configure the SSH host fingerprint in the integration. [Wi-Fi monitor documentation](https://github.com/dkwolf1/ha-tplink-card#wi-fi-channels-and-experimental-optimization)
+Select the relevant main Deco under **Mesh installation** if you have multiple meshes. Home Assistant administrators can use the switches in **Wi-Fi networks** when the selected mesh provides the corresponding entities. To scan and optimize, also enable the experimental feature and configure the SSH host fingerprint in the integration. [Wi-Fi setup and controls](https://github.com/dkwolf1/ha-tplink-card#wi-fi-channels-and-experimental-optimization)
 
 [Deutsch](https://github.com/dkwolf1/ha-tplink-card#wlan-auf-deutsch) · [Français](https://github.com/dkwolf1/ha-tplink-card#wi-fi-en-français)
 
@@ -42,4 +42,5 @@ On an existing **Sections** tab, edit the **view YAML**. Set `max_columns: 3` at
 
 - **Card missing after installation.** Reload the browser and check the dashboard resource URL and the **JavaScript module** type.
 - **Wrong mesh.** In the card editor, use **Mesh installation** to select the correct mesh.
+- **Wi-Fi controls missing.** Check the installed ha-deco version, the selected mesh and the corresponding entities. For actions, use a Home Assistant administrator account.
 - **Live traffic but an empty chart.** Check that Home Assistant Recorder records both the total download and upload sensors.
