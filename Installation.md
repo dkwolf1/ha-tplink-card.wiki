@@ -16,7 +16,7 @@ For older installations with HACS, use the [HACS repository link](https://my.hom
 
 ## Wi-Fi scan and optimization
 
-**Compatibility change in ha-tplink-card v3.0.0.** The **Wi-Fi scan and optimization** button and the **Guest network** and **IoT network** switches require **dkwolf1/ha-deco v4.2.0-beta.2 or later**. Earlier versions can still show reported channels, widths and network status. [ha-deco v4.2.0-beta.2](https://github.com/dkwolf1/ha-deco/releases/tag/v4.2.0-beta.2)
+**Compatibility change in ha-tplink-card v3.0.0.** The **Wi-Fi scan and optimization** button and the **Guest Wi-Fi** and **IoT Wi-Fi 2.4 GHz** switches require **dkwolf1/ha-deco v4.2.0-beta.2 or later**. Earlier versions can still show reported channels, widths and network status. [ha-deco v4.2.0](https://github.com/dkwolf1/ha-deco/releases/tag/v4.2.0)
 
 Select the relevant main Deco under **Mesh installation** if you have multiple meshes. Home Assistant administrators can use the switches in **Wi-Fi networks** when the selected mesh provides the corresponding entities. To scan and optimize, also enable the experimental feature and configure the SSH host fingerprint in the integration. [Wi-Fi setup and controls](https://github.com/dkwolf1/ha-tplink-card#wi-fi-channels-and-experimental-optimization)
 

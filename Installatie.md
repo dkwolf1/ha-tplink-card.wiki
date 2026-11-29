@@ -16,7 +16,7 @@ Gebruik op oudere installaties met HACS de [HACS-link](https://my.home-assistant
 
 ## Wifi scannen en optimaliseren
 
-**Gewijzigde versievereiste in ha-tplink-card v3.0.0.** De knop **Wifi scannen en optimaliseren** en de schakelaars voor **Gastnetwerk** en **IoT-netwerk** vereisen **dkwolf1/ha-deco v4.2.0-beta.2 of nieuwer**. Oudere versies kunnen gemelde kanalen, kanaalbreedtes en netwerkstatus blijven tonen. [ha-deco v4.2.0-beta.2](https://github.com/dkwolf1/ha-deco/releases/tag/v4.2.0-beta.2)
+**Gewijzigde versievereiste in ha-tplink-card v3.0.0.** De knop **Wifi scannen en optimaliseren** en de schakelaars **Gastwifi** en **IoT-wifi 2,4 GHz** vereisen **dkwolf1/ha-deco v4.2.0-beta.2 of nieuwer**. Oudere versies kunnen gemelde kanalen, kanaalbreedtes en netwerkstatus blijven tonen. [ha-deco v4.2.0](https://github.com/dkwolf1/ha-deco/releases/tag/v4.2.0)
 
 Kies bij meerdere meshes de juiste hoofd-Deco onder **Mesh-installatie**. Home Assistant-beheerders kunnen de schakelaars onder **WiFi-netwerken** gebruiken als de gekozen mesh de bijbehorende entiteiten aanbiedt. Schakel voor scannen en optimaliseren ook de experimentele functie in en stel de SSH-vingerafdruk in bij de integratie. [Wifi instellen en bedienen](https://github.com/dkwolf1/ha-tplink-card#wifi-kanalen-en-experimentele-optimalisatie)
 
