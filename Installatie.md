@@ -22,6 +22,16 @@ Kies bij meerdere meshes de juiste hoofd-Deco onder **Mesh-installatie**. Home A
 
 [Deutsch](https://github.com/dkwolf1/ha-tplink-card#wlan-auf-deutsch) · [Français](https://github.com/dkwolf1/ha-tplink-card#wi-fi-en-français)
 
+## Een Deco of de mesh herstarten
+
+Vanaf kaartversie v3.1.0 kunnen Home Assistant-beheerders een Deco of de hele mesh herstarten. Hiervoor is een ha-deco-build met herstartentiteiten nodig. Die entiteiten ontbreken in de gepubliceerde ha-deco-release v4.2.0.
+
+1. Open de apparaatpagina in Home Assistant en schakel **Deco herstarten** in voor de betreffende Deco of **Mesh herstarten** op de hoofd-Deco.
+2. Selecteer in de kaart een Deco en gebruik het herstarticoon in het detailpaneel. Voor de hele mesh open je **Beheer** boven het meshdiagram. Kies bij meerdere meshes eerst de juiste integratie-instance in de kaarteditor.
+3. Lees de waarschuwing. Vraagt de integratie om bevestiging, klik dan zelf binnen 30 seconden op **Herstart bevestigen** met hetzelfde beheerdersaccount.
+
+Ontbreekt de bediening? Controleer of de knopentiteit bij de gekozen Deco-installatie hoort, ingeschakeld is en beschikbaar is. Ontbreekt een Deco in het overzicht, controleer dan of zijn apparaattracker is ingeschakeld.
+
 ## Kaart breder maken
 
 Laat **Formaat** op **Automatisch** staan. Vanaf 800 px kaartbreedte gebruikt de kaart twee kolommen. Wil je een eigen tabblad voor de kaart, kies dan **Paneel (1 kaart)** en plaats de kaart daar alleen.

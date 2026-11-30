@@ -22,6 +22,16 @@ Select the relevant main Deco under **Mesh installation** if you have multiple m
 
 [Deutsch](https://github.com/dkwolf1/ha-tplink-card#wlan-auf-deutsch) · [Français](https://github.com/dkwolf1/ha-tplink-card#wi-fi-en-français)
 
+## Restart a Deco or the mesh
+
+Card v3.1.0 adds restart controls for Home Assistant administrators. They require a ha-deco build that supplies restart button entities. The published ha-deco v4.2.0 release does not include them.
+
+1. Open the Deco device page in Home Assistant and enable **Reboot Deco** for the device or **Reboot mesh** on the main Deco.
+2. In the card, select a Deco and use the restart icon in the detail panel, or open **Manage** above the mesh diagram to restart the whole mesh. With multiple meshes, select the intended integration entry in the card editor.
+3. Read the warning. If prompted, click **Confirm restart** yourself within 30 seconds using the same administrator account.
+
+If the restart control is missing, check that its button entity belongs to the selected Deco setup and is enabled and available. For a missing Deco, check that its device tracker is enabled.
+
 ## Make the card wider
 
 Leave the card's layout setting on **Automatic**. The card uses two columns when it has at least 800 px of space. For a dedicated tab, choose **Panel (1 card)** and place the card there on its own.
