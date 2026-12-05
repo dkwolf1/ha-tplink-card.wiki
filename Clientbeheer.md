@@ -4,6 +4,12 @@
 
 De kaart is standaard alleen-lezen. Een Home Assistant-beheerder kan blokkeren en hernoemen afzonderlijk aanzetten.
 
+## Clients zoeken op naam, MAC of IP
+
+Kies vanaf **ha-tplink-card v3.2.0** **Clients zoeken** onder **Clientactiviteit**. Zoek op naam, MAC- of IP-adres en filter op Deco of verbindingstype. Kies een gekoppelde Deco om de details te openen.
+
+De lijst toont de laatst door Home Assistant gemelde adressen. Ontbreekt een waarde, dan zie je een streepje. Kies bij meerdere meshes de juiste **Mesh-installatie** in de kaarteditor. Ingeschakelde clientacties verschijnen ook bij de zoekresultaten als je beheerdersrechten hebt en de integratie de actie ondersteunt.
+
 ## Een apparaat blokkeren of deblokkeren
 
 Je hebt **ha-tplink-card v1.5.0 of nieuwer** en [ha-deco v4.0.0 of nieuwer](https://github.com/dkwolf1/ha-deco/releases/tag/v4.0.0) nodig.

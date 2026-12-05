@@ -4,6 +4,12 @@
 
 The card is read-only by default. A Home Assistant administrator can enable blocking and renaming independently. The English labels below are available from card version 1.7.0.
 
+## Find clients by name, MAC or IP
+
+Starting with **ha-tplink-card v3.2.0**, select **Find clients** under **Client activity**. Search by name, MAC or IP address and filter by Deco or connection type. Select a linked Deco to open its details.
+
+The directory shows the last addresses reported by Home Assistant and a dash for missing values. If you have several meshes, select the intended **Mesh installation** in the card editor. Enabled client actions also appear in results when the existing administrator and integration requirements are met.
+
 ## Block or unblock a client
 
 You need **ha-tplink-card v1.5.0 or later** and [ha-deco v4.0.0 or later](https://github.com/dkwolf1/ha-deco/releases/tag/v4.0.0).
