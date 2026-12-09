@@ -32,6 +32,14 @@ Card v3.1.0 adds restart controls for Home Assistant administrators. They requir
 
 If the restart control is missing, check that its button entity belongs to the selected Deco setup and is enabled and available. For a missing Deco, check that its device tracker is enabled.
 
+## Check mesh health
+
+Starting with **ha-tplink-card v3.3.0**, enable **Show mesh health check** in the card editor or set `mesh_health_check: true` in YAML. Select **Mesh installation** first if you have multiple meshes.
+
+Open **Technical diagnostics**. **Check mesh** appears when Home Assistant provides `tplink_deco.check_mesh_health` for the selected setup. A **Last mesh check** sensor can supply the latest report even when the action is unavailable.
+
+The report lists each unit’s last reported link, ping replies and average round-trip time from Home Assistant. The connection column shows what Deco reported. **No reply** means the ping was unanswered. The mesh diagram shows the separate Deco online status.
+
 ## Make the card wider
 
 Leave the card's layout setting on **Automatic**. The card uses two columns when it has at least 800 px of space. For a dedicated tab, choose **Panel (1 card)** and place the card there on its own.

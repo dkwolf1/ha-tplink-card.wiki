@@ -22,6 +22,7 @@ De kaart en editor volgen de taal van je Home Assistant-profiel. Engels en Neder
 - **Netwerkactiviteit** toont de actuele download- en uploadsnelheid. De grafiek gebruikt metingen die Home Assistant Recorder opslaat.
 - **WiFi-netwerken** toont de netwerkstatus en gemelde kanalen. De monitor en de gast- en IoT-schakelaars vereisen compatibele entiteiten en een ondersteunde integratieversie. [Wifi-bediening](Installatie#wifi-scannen-en-optimaliseren)
 - Open **Technische diagnose** voor de tabel per Deco en de API-details. Selecteer een Deco om zijn details hoger op de kaart te zien.
+- De optionele **Meshcontrole** toont pingantwoorden en reactietijd vanaf Home Assistant onder Technische diagnose. [Mesh controleren](Installatie#mesh-controleren)
 - **Clientbeheer** laat Home Assistant-beheerders optioneel apparaten blokkeren, deblokkeren of hernoemen. [Clientbeheer instellen](Clientbeheer)
 - **Clients zoeken** doorzoekt de gekozen mesh op naam, MAC- of IP-adres. [Zoeken en filteren](Clientbeheer#clients-zoeken-op-naam-mac-of-ip)
 - **Herstartbediening** laat beheerders een Deco of de hele mesh herstarten als de gekozen integratie de bijbehorende knoppen levert. [Een Deco of de mesh herstarten](Installatie#een-deco-of-de-mesh-herstarten)

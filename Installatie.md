@@ -32,6 +32,14 @@ Vanaf kaartversie v3.1.0 kunnen Home Assistant-beheerders een Deco of de hele me
 
 Ontbreekt de bediening? Controleer of de knopentiteit bij de gekozen Deco-installatie hoort, ingeschakeld is en beschikbaar is. Ontbreekt een Deco in het overzicht, controleer dan of zijn apparaattracker is ingeschakeld.
 
+## Mesh controleren
+
+Zet vanaf **ha-tplink-card v3.3.0** **Meshcontrole tonen** aan in de kaarteditor of stel `mesh_health_check: true` in via YAML. Kies bij meerdere meshes eerst de juiste **Mesh-installatie**.
+
+Open **Technische diagnose**. **Mesh controleren** verschijnt als Home Assistant de actie `tplink_deco.check_mesh_health` aanbiedt voor de gekozen installatie. De sensor voor de laatste meshcontrole kan het rapport ook tonen als de actie ontbreekt.
+
+Het rapport toont per Deco de laatst gemelde verbinding, het aantal pingantwoorden en de gemiddelde reactietijd heen en terug vanaf Home Assistant. De verbindingskolom toont wat Deco heeft gemeld. **Geen antwoord** betekent dat de ping onbeantwoord bleef. De online status van Deco staat in het meshdiagram.
+
 ## Kaart breder maken
 
 Laat **Formaat** op **Automatisch** staan. Vanaf 800 px kaartbreedte gebruikt de kaart twee kolommen. Wil je een eigen tabblad voor de kaart, kies dan **Paneel (1 kaart)** en plaats de kaart daar alleen.
