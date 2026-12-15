@@ -10,6 +10,12 @@ Starting with **ha-tplink-card v3.2.0**, select **Find clients** under **Client 
 
 The directory shows the last addresses reported by Home Assistant and a dash for missing values. If you have several meshes, select the intended **Mesh installation** in the card editor. Enabled client actions also appear in results when the existing administrator and integration requirements are met.
 
+## DHCP reservations
+
+With card v3.4.0 and [ha-deco v4.7.0](https://github.com/dkwolf1/ha-deco/releases/tag/v4.7.0), **Find clients** shows **Reserved IP** separately from **Current IP** for clients with a reported reservation. Enable **Show DHCP reservation count** to see the reported total in the main Deco’s details. An explicit zero is shown when the integration reports zero.
+
+To make changes, enable experimental DHCP reservation writes in the integration and **Allow DHCP reservations** in the card editor. Only Home Assistant administrators can use these controls. The Deco must be serving DHCP in router mode. Open a client’s details to select **Reserve IP** or **Remove reservation**. Removal requires the action available in [ha-deco v4.8.0](https://github.com/dkwolf1/ha-deco/releases/tag/v4.8.0). These actions can briefly interrupt Wi-Fi. After removal, the client can keep its current IP until the lease renews.
+
 ## Block or unblock a client
 
 You need **ha-tplink-card v1.5.0 or later** and [ha-deco v4.0.0 or later](https://github.com/dkwolf1/ha-deco/releases/tag/v4.0.0).

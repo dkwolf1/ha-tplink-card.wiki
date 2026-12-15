@@ -40,6 +40,12 @@ Open **Technical diagnostics**. **Check mesh** appears when Home Assistant provi
 
 The report lists each unit’s last reported link, ping replies and average round-trip time from Home Assistant. The connection column shows what Deco reported. **No reply** means the ping was unanswered. The mesh diagram shows the separate Deco online status.
 
+## Backhaul and satellite diagnostics
+
+Under **Technical diagnostics**, **Backhaul** counts wired, wireless and unknown satellite connections. A wired satellite without a reported upstream Deco shows **Ethernet backhaul**. The map uses the reported topology for its links.
+
+Satellite CPU and memory appear when the integration provides those sensors. Availability depends on the Deco model and firmware. See [ha-deco v4.8.0](https://github.com/dkwolf1/ha-deco/releases/tag/v4.8.0).
+
 ## Make the card wider
 
 Leave the card's layout setting on **Automatic**. The card uses two columns when it has at least 800 px of space. For a dedicated tab, choose **Panel (1 card)** and place the card there on its own.

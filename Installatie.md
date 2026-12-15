@@ -40,6 +40,12 @@ Open **Technische diagnose**. **Mesh controleren** verschijnt als Home Assistant
 
 Het rapport toont per Deco de laatst gemelde verbinding, het aantal pingantwoorden en de gemiddelde reactietijd heen en terug vanaf Home Assistant. De verbindingskolom toont wat Deco heeft gemeld. **Geen antwoord** betekent dat de ping onbeantwoord bleef. De online status van Deco staat in het meshdiagram.
 
+## Backhaul en satellietdiagnose
+
+Onder **Technische diagnose** telt **Backhaul** de bekabelde, draadloze en onbekende satellietverbindingen. Een bekabelde satelliet zonder gemelde gekoppelde Deco toont **Ethernet-backhaul**. De kaart tekent lijnen op basis van de gemelde topologie.
+
+CPU- en geheugengebruik per satelliet verschijnen als de integratie die sensoren levert. Dit hangt af van het Deco-model en de firmware. Zie [ha-deco v4.8.0](https://github.com/dkwolf1/ha-deco/releases/tag/v4.8.0).
+
 ## Kaart breder maken
 
 Laat **Formaat** op **Automatisch** staan. Vanaf 800 px kaartbreedte gebruikt de kaart twee kolommen. Wil je een eigen tabblad voor de kaart, kies dan **Paneel (1 kaart)** en plaats de kaart daar alleen.

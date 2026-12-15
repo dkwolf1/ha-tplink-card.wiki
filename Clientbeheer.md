@@ -10,6 +10,12 @@ Kies vanaf **ha-tplink-card v3.2.0** **Clients zoeken** onder **Clientactiviteit
 
 De lijst toont de laatst door Home Assistant gemelde adressen. Ontbreekt een waarde, dan zie je een streepje. Kies bij meerdere meshes de juiste **Mesh-installatie** in de kaarteditor. Ingeschakelde clientacties verschijnen ook bij de zoekresultaten als je beheerdersrechten hebt en de integratie de actie ondersteunt.
 
+## DHCP-reserveringen
+
+Vanaf kaartversie v3.4.0 met [ha-deco v4.7.0](https://github.com/dkwolf1/ha-deco/releases/tag/v4.7.0) toont **Clients zoeken** het **Gereserveerd IP** apart van het **Actueel IP** als er een reservering is gemeld. Zet **Aantal DHCP-reserveringen tonen** aan om het gemelde totaal te zien bij de details van de hoofd-Deco. De kaart toont nul als de integratie nul meldt.
+
+Zet experimentele DHCP-reserveringen aan in de integratie en schakel **DHCP-reserveren toestaan** in de kaarteditor in. Alleen Home Assistant-beheerders kunnen deze bediening gebruiken. De Deco moet in routermodus staan en DHCP verzorgen. Open de clientdetails en kies **IP reserveren** of **Reservering opheffen**. Opheffen vereist de actie uit [ha-deco v4.8.0](https://github.com/dkwolf1/ha-deco/releases/tag/v4.8.0). Bij beide acties kan wifi kort wegvallen. Na opheffen kan de client zijn actuele IP behouden tot de lease wordt vernieuwd.
+
 ## Een apparaat blokkeren of deblokkeren
 
 Je hebt **ha-tplink-card v1.5.0 of nieuwer** en [ha-deco v4.0.0 of nieuwer](https://github.com/dkwolf1/ha-deco/releases/tag/v4.0.0) nodig.
