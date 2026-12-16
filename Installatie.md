@@ -22,6 +22,16 @@ Kies bij meerdere meshes de juiste hoofd-Deco onder **Mesh-installatie**. Home A
 
 [Deutsch](https://github.com/dkwolf1/ha-tplink-card#wlan-auf-deutsch) · [Français](https://github.com/dkwolf1/ha-tplink-card#wi-fi-en-français)
 
+## Deco-leds bekijken en wijzigen
+
+**Compatibiliteit.** Deze functie is beschikbaar vanaf kaartversie v3.5.0 en gebruikt de ledondersteuning die is voorbereid voor ha-deco v4.9.0. De geïnstalleerde integratie bepaalt per Deco welke gegevens en bediening beschikbaar zijn.
+
+Met een compatibele [ha-deco](https://github.com/dkwolf1/ha-deco)-build die de ledstandsensor levert, toont het meshdiagram een lampje op elke Deco met ledgegevens. Selecteer een Deco en bekijk **Led** in de details. Je ziet **Altijd aan**, **Altijd uit**, **Gepland uit** met de gemelde tijden of **Volgt hoofd-Deco**. Het lampje toont de verwachte stand op basis van de instelling en het schema in de tijdzone van Home Assistant.
+
+Meld je aan als Home Assistant-beheerder om **Led wijzigen** te gebruiken. Zet ledbediening aan in de integratie en kies bij meerdere meshes de gewenste **Mesh-installatie**. De kaart toont de standen waarvoor de integratie een actie aanbiedt en `can_control: true` meldt voor de gekozen Deco. Kies de nieuwe stand, vul bij een schema beide tijden in en bevestig. Het schema kan over middernacht lopen. Je kunt ook een ondersteunde hoofd-Deco wijzigen. Deco’s die hem volgen nemen de instelling over. De kaart werkt de weergave bij zodra Home Assistant de nieuwe instelling meldt.
+
+Ontbreekt **Led wijzigen**? Controleer of je beheerder bent, of ledbediening aanstaat in de integratie en of de ledstandsensor van de Deco `can_control: true` meldt. Volgers tonen de overgenomen instelling.
+
 ## Een Deco of de mesh herstarten
 
 Vanaf kaartversie v3.1.0 kunnen Home Assistant-beheerders een Deco of de hele mesh herstarten. Hiervoor is een ha-deco-build met herstartentiteiten nodig. Die entiteiten ontbreken in de gepubliceerde ha-deco-release v4.2.0.

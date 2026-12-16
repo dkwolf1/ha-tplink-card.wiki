@@ -22,6 +22,16 @@ Select the relevant main Deco under **Mesh installation** if you have multiple m
 
 [Deutsch](https://github.com/dkwolf1/ha-tplink-card#wlan-auf-deutsch) · [Français](https://github.com/dkwolf1/ha-tplink-card#wi-fi-en-français)
 
+## Deco LED status and controls
+
+**Compatibility.** This feature is available in card v3.5.0 and uses the LED support prepared for ha-deco v4.9.0. Availability depends on what the installed integration reports for each Deco.
+
+With a compatible [ha-deco](https://github.com/dkwolf1/ha-deco) build that exposes the LED mode sensor, the mesh diagram shows a lamp on each Deco with LED data. Select a Deco to see **LED** in its details. The panel shows **Always on**, **Always off**, **Scheduled off** with the reported times, or **Follows main Deco**. The indicator shows the expected state from the configured mode and schedule in the Home Assistant time zone.
+
+Sign in as a Home Assistant administrator to use **Change LED**. Enable LED control in the integration and, if you have multiple meshes, select the intended **Mesh installation**. The card offers the modes for which the integration provides an action and reports `can_control: true` for the selected Deco. Select the new mode, enter both off times for a schedule, and confirm. Schedules can span midnight. A supported main Deco can be changed too, and its followers inherit the setting. The card updates when Home Assistant reports the new setting.
+
+If **Change LED** is missing, check that you have administrator rights, that LED control is enabled, and that the Deco’s LED mode sensor reports `can_control: true`. Followers display the inherited setting.
+
 ## Restart a Deco or the mesh
 
 Card v3.1.0 adds restart controls for Home Assistant administrators. They require a ha-deco build that supplies restart button entities. The published ha-deco v4.2.0 release does not include them.

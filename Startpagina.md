@@ -25,6 +25,7 @@ De kaart en editor volgen de taal van je Home Assistant-profiel. Engels en Neder
 - De optionele **Meshcontrole** toont pingantwoorden en reactietijd vanaf Home Assistant onder Technische diagnose. [Mesh controleren](Installatie#mesh-controleren)
 - **Clientbeheer** laat Home Assistant-beheerders optioneel apparaten blokkeren, deblokkeren of hernoemen. [Clientbeheer instellen](Clientbeheer)
 - **Clients zoeken** doorzoekt de gekozen mesh op naam, MAC- of IP-adres. [Zoeken en filteren](Clientbeheer#clients-zoeken-op-naam-mac-of-ip)
+- **Deco-leds** tonen de verwachte ledstand, de instelling en de uitschakeltijden. Beheerders kunnen een ondersteunde Deco wijzigen. [Deco-leds bekijken en wijzigen](Installatie#deco-leds-bekijken-en-wijzigen)
 - **Herstartbediening** laat beheerders een Deco of de hele mesh herstarten als de gekozen integratie de bijbehorende knoppen levert. [Een Deco of de mesh herstarten](Installatie#een-deco-of-de-mesh-herstarten)
 
 Ontbreekt de kaart, zie je de verkeerde mesh of blijft de grafiek leeg? Bekijk [veelvoorkomende problemen](Installatie#veelvoorkomende-problemen).

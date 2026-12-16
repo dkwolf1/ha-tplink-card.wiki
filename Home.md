@@ -25,6 +25,7 @@ The card and editor follow your Home Assistant profile language. English and Dut
 - **Mesh health check** shows ping replies and latency from Home Assistant under Technical diagnostics when enabled. [Check mesh health](Installation#check-mesh-health)
 - **Client controls** let Home Assistant administrators optionally block, unblock or rename devices. [Set up client controls](Client-controls)
 - **Find clients** searches the selected mesh by name, MAC or IP address. [Search and filter](Client-controls#find-clients-by-name-mac-or-ip)
+- **Deco LED status and controls** show the expected LED state, the configured mode and off times. Administrators can edit a supported Deco. [Deco LED status and controls](Installation#deco-led-status-and-controls)
 - **Restart controls** let administrators restart a Deco or the entire mesh when the selected integration provides the corresponding buttons. [Restart a Deco or the mesh](Installation#restart-a-deco-or-the-mesh)
 
 If the card is missing, shows the wrong mesh, or has an empty chart, see [common problems](Installation#common-problems).
